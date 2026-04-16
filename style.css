@@ -1,0 +1,78 @@
+/* General Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+.dept-header {
+    text-align: center;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    border-bottom: 4px solid #3498db;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 1rem 5%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    padding: 0 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Responsive Grid System */
+.content-grid {
+    display: grid;
+    padding: 40px 5%;
+    gap: 20px;
+    /* Desktop Default: 3 Columns */
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Member Section */
+.team-credits {
+    background: #fff;
+    padding: 20px 5%;
+    margin-top: 40px;
+    border-top: 1px solid #ddd;
+    text-align: center;
+}
+
+/* BREAKPOINT: Tablet/Mobile Transition */
+@media (max-width: 768px) {
+    .content-grid {
+        /* Mobile: Switch to 1 Column */
+        grid-template-columns: 1fr;
+    }
+    
+    .nav-links {
+        display: none; /* Simplification for mobile view */
+    }
+    
+    .dept-header h1 {
+        font-size: 1.2rem;
+    }
+}
